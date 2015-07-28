@@ -6,12 +6,14 @@
 * [Translation Team](Lucee-TranslationTeam)
 
 ## Installing and Upgrading
+
 ### Windows
 * [System Requirements](Lucee-MSSystemReq)
 * [Launching The Installer](Lucee-MSLaunching)
 * [Manually Upgrading Tomcat](Lucee-MSUpgradingTomcat)
 * [Manually Upgrading The JRE](Lucee-MSUpgradingJRE)
 * [Solutions to Common Problems](Lucee-MSCommonProblems)
+
 ### Linux
 * [System Requirements](Lucee-LinSystemReq)
 * [Launching The Installer](Lucee-LinLaunching)
@@ -22,6 +24,7 @@
 * [Solutions to Common Problems](Lucee-LinCommonProblems)
 
 ## Server Administration
+
 ### Windows
 * [Starting and Stopping Lucee](Lucee-MSStartStop)
 * [Adding New Sites](Lucee-MSAddingSites)
@@ -30,6 +33,7 @@
 * [Updating Tomcat's "server.xml" File](Lucee-MSTomcatServerXML)
 * [Implementing Log Rotation with Log4j](Lucee-MSLog4JRotation)
 * [Configuring SES URL's](Lucee-MSSESURL)
+
 ### Linux
 * [Starting and Stopping Lucee](Lucee-LinStartStop)
 * [Configure Tomcat to Listen to Port 80](Lucee-TomcatPort80)
@@ -44,5 +48,5 @@ The following sections are intended for system administrators who want to deploy
 * [Locking Down Your Lucee Stack](Lucee-LuceeStack)
 * [Locking Down Lucee Server](Lucee-LuceeServer)
 
-=== Contribute ===
+## Contribute
 * [How to Report Problems/Suggest Features](Lucee-DevContact)
