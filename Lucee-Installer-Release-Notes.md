@@ -1,3 +1,10 @@
+## Lucee 4.5.1.022 pl1
+Lucee 4.5.1.022 pl1 was released July 29 2015
+
+* [FIX] All: References to Railo have been completely removed from the tomcat web.xml file. ([#69](https://github.com/utdream/CFML-Installers/issues/69))
+* [FIX] All: Superflous and confusing 'localhost' host entry has been removed from the tomcat server.xml file. ([#70](https://github.com/utdream/CFML-Installers/issues/70))
+* [FIX] Linux: Typos and errors in the mod_cfml scripts have been corrected ([#71](https://github.com/utdream/CFML-Installers/issues/71),[#72](https://github.com/utdream/CFML-Installers/issues/72))
+
 ## Lucee 4.5.1.022 pl0
 Lucee 4.5.1.022 pl0 was released July 16 2015
 
