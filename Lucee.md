@@ -1,5 +1,5 @@
 ## General Information
-* [Release Notes](Lucee-ReleaseNotes)
+* [Release Notes](Lucee-Installer-Release-Notes)
 * [Thanks to...](Lucee-ThankYou)
 * [Translation Team](Lucee-TranslationTeam)
 
