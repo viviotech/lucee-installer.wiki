@@ -29,7 +29,7 @@
 * [Updating Memory Settings](Lucee-MSMemorySettings)
 * [Utilizing Tomcat's Built-In Web Server](Lucee-MSTomcatWebServer)
 * [Updating Tomcat's "server.xml" File](Lucee-MSTomcatServerXML)
-* [Implementing Log Rotation with Log4j](Lucee-MSLog4JRotation)
+* [Implementing Log Rotation with Log4j](Lucee-Log-Rotation-with-Log4j)
 * [Configuring SES URL's](Lucee-MSSESURL)
 
 ### Linux
