@@ -1,6 +1,6 @@
 ## General Information
 * [Release Notes](Lucee-Installer-Release-Notes)
-* [Thanks to...](Lucee-ThankYou)
+* [Thanks to...](Lucee-Thanks-To...)
 * [Translation Team](Lucee-TranslationTeam)
 
 ## Installing and Upgrading
