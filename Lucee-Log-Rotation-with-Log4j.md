@@ -76,11 +76,11 @@ We will need to update the default context config so that logging data is "trapp
 
 In that file, we need to update this line:
 
-<code><Context useHttpOnly="true"></code>
+`<Context useHttpOnly="true">`
 
 to this:
 
-<code><Context useHttpOnly="true" swallowOutput="true"></code>
+`<Context useHttpOnly="true" swallowOutput="true">`
 
 ### Adjusting the Tomcat Service Control
 
