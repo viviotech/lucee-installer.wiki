@@ -4,6 +4,7 @@ Lucee 4.5.2.018 pl0 was released November 10, 2015
 * [UPDATE] All: Updated Tomcat from version 8.0.24 to version 8.0.28
 * [UPDATE] All: Updated the JRE from version 1.8.0_45 to version 1.8.0_66
 * [UPDATE] All: Updated the mod_cfml valve component from version 1.1.04 to version 1.1.05
+* [FIX] Linux: Removed irrelevant memory setting from Tomcat setenv.sh file. ([#75](https://github.com/utdream/CFML-Installers/issues/75))
 
 ## Lucee 4.5.1.022 pl1
 Lucee 4.5.1.022 pl1 was released July 29 2015
