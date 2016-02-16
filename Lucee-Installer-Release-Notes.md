@@ -1,30 +1,37 @@
+## Lucee 5.0.0.178-BETA pl0
+Lucee 5.0.0.178-BETA pl0 has yet to be released...
+
+* [UPDATE] All: Updated Tomcat from version 8.0.28 to version 8.0.32
+* [UPDATE] All: Updated the JRE from version 1.8.0_66 to version 1.8.0_74
+* [FIX] Linux: Corrected for system detection function for Amazon Linux in install_mod_cfml.sh script ([#74](https://github.com/utdream/lucee-installer/issues/74))
+
 ## Lucee 4.5.2.018 pl0
 Lucee 4.5.2.018 pl0 was released November 10, 2015
 
 * [UPDATE] All: Updated Tomcat from version 8.0.24 to version 8.0.28
 * [UPDATE] All: Updated the JRE from version 1.8.0_45 to version 1.8.0_66
 * [UPDATE] All: Updated the mod_cfml valve component from version 1.1.04 to version 1.1.05
-* [FIX] Linux: Removed irrelevant memory setting from Tomcat setenv.sh file. ([#75](https://github.com/utdream/CFML-Installers/issues/75))
+* [FIX] Linux: Removed irrelevant memory setting from Tomcat setenv.sh file. ([#75](https://github.com/utdream/lucee-installer/issues/75))
 
 ## Lucee 4.5.1.022 pl1
 Lucee 4.5.1.022 pl1 was released July 29 2015
 
-* [FIX] All: References to Railo have been completely removed from the tomcat web.xml file. ([#69](https://github.com/utdream/CFML-Installers/issues/69))
-* [FIX] All: Superflous and confusing 'localhost' host entry has been removed from the tomcat server.xml file. ([#70](https://github.com/utdream/CFML-Installers/issues/70))
-* [FIX] Linux: Typos and errors in the mod_cfml install and uninstall scripts have been corrected ([#71](https://github.com/utdream/CFML-Installers/issues/71),[#72](https://github.com/utdream/CFML-Installers/issues/72))
+* [FIX] All: References to Railo have been completely removed from the tomcat web.xml file. ([#69](https://github.com/utdream/lucee-installer/issues/69))
+* [FIX] All: Superflous and confusing 'localhost' host entry has been removed from the tomcat server.xml file. ([#70](https://github.com/utdream/lucee-installer/issues/70))
+* [FIX] Linux: Typos and errors in the mod_cfml install and uninstall scripts have been corrected ([#71](https://github.com/utdream/lucee-installer/issues/71),[#72](https://github.com/utdream/lucee-installer/issues/72))
 
 ## Lucee 4.5.1.022 pl0
 Lucee 4.5.1.022 pl0 was released July 16 2015
 
 * [UPDATE] All: Updated Tomcat from version 7 to Tomcat 8.0.24
 * [UPDATE] All: Updated the JRE from version 1.7 to 1.8.0_45
-* [NEW] All: mod_cfml install is now optional and can be selected during the install process ([#44](https://github.com/utdream/CFML-Installers/issues/44))
-* [FIX] All: Disable MessageBrokerServlet for increased security ([#68](https://github.com/utdream/CFML-Installers/issues/68))
-* [FIX] All: Disable JAR scanning to boost startup times ([#65](https://github.com/utdream/CFML-Installers/issues/65))
-* [FIX] All: service.bat attempts to use system JRE ([#64](https://github.com/utdream/CFML-Installers/issues/64))
-* [FIX] All: Installer no longer tries to configure document root for default host in Windows/IIS installs. Instead, systems should rely on mod_cfml to handle configuration of hosts. ([#62](https://github.com/utdream/CFML-Installers/issues/62),[#60](https://github.com/utdream/CFML-Installers/issues/60))
-* [FIX] All: shutdown method update in railo_ctl ([#61](https://github.com/utdream/CFML-Installers/issues/61))
-* [FIX] Linux: Tomcat setenv.sh script now uses CATALINA_OPTS by default for improved shutdown memory performance ([#57](https://github.com/utdream/CFML-Installers/issues/57))
+* [NEW] All: mod_cfml install is now optional and can be selected during the install process ([#44](https://github.com/utdream/lucee-installer/issues/44))
+* [FIX] All: Disable MessageBrokerServlet for increased security ([#68](https://github.com/utdream/lucee-installer/issues/68))
+* [FIX] All: Disable JAR scanning to boost startup times ([#65](https://github.com/utdream/lucee-installer/issues/65))
+* [FIX] All: service.bat attempts to use system JRE ([#64](https://github.com/utdream/lucee-installer/issues/64))
+* [FIX] All: Installer no longer tries to configure document root for default host in Windows/IIS installs. Instead, systems should rely on mod_cfml to handle configuration of hosts. ([#62](https://github.com/utdream/lucee-installer/issues/62),[#60](https://github.com/utdream/lucee-installer/issues/60))
+* [FIX] All: shutdown method update in railo_ctl ([#61](https://github.com/utdream/lucee-installer/issues/61))
+* [FIX] Linux: Tomcat setenv.sh script now uses CATALINA_OPTS by default for improved shutdown memory performance ([#57](https://github.com/utdream/lucee-installer/issues/57))
 
 ## Lucee 4.5.1.000 pl0
 Lucee 4.5.1.000 pl0 was released February 19 2015
