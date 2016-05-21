@@ -1,5 +1,16 @@
+## Lucee 5.0.0.252 pl0
+Lucee 5.0.0.252 pl0 was released May 20, 2016
+
+* [UPDATE] All: Updated Tomcat from version 8.0.32 to version 8.0.35
+* [UPDATE] All: Updated the JRE from version 1.8.0_74 to version 1.8.0_92
+* [UPDATE] Windows: Updated the BonCode Connector to version 1.0.27
+* [UPDATE] All: Updated copyright notifications for 2016 ([#81](https://github.com/utdream/lucee-installer/issues/81))
+* [FIX] All: Removed 'railopass' parameter from unattended mode ([#76](https://github.com/utdream/lucee-installer/issues/76))
+* [FIX] All: Updated and corrected links on the Lucee Welcome Page ([#78](https://github.com/utdream/lucee-installer/issues/78))
+* [FIX] All: Remove superfluous mod_proxy config ([#80](https://github.com/utdream/lucee-installer/issues/80))
+
 ## Lucee 5.0.0.178-BETA pl0
-Lucee 5.0.0.178-BETA pl0 has yet to be released...
+Lucee 5.0.0.178-BETA pl0 was never officially released.
 
 * [UPDATE] All: Updated Tomcat from version 8.0.28 to version 8.0.32
 * [UPDATE] All: Updated the JRE from version 1.8.0_66 to version 1.8.0_74
