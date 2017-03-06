@@ -1,3 +1,9 @@
+## Lucee 5.1.2.024 pl0
+Lucee 5.1.2.024 pl0 was released March 6th, 2016
+
+* [UPDATE] Windows: Installers do not properly detect Win10 & Win2016 ([#85](https://github.com/utdream/lucee-installer/issues/85))
+* [UPDATE] Windows: Windows service scripts don't fail properly ([#84](https://github.com/utdream/lucee-installer/issues/84))
+
 ## Lucee 5.1.1.065 pl0
 Lucee 5.1.1.065 pl0 was released February 9, 2017
 
