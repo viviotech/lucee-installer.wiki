@@ -1,5 +1,11 @@
+## Lucee 5.1.4.019 pl0
+Lucee 5.1.4.019 pl0 was released May 4th, 2017
+
+* [UPDATE] All: Updated the JRE to version 1.8.0_131
+* [UPDATE] All: Updated Tomcat to version 8.5.14
+
 ## Lucee 5.1.2.024 pl0
-Lucee 5.1.2.024 pl0 was released March 6th, 2016
+Lucee 5.1.2.024 pl0 was released March 6th, 2017
 
 * [UPDATE] Windows: Installers do not properly detect Win10 & Win2016 ([#85](https://github.com/utdream/lucee-installer/issues/85))
 * [UPDATE] Windows: Windows service scripts don't fail properly ([#84](https://github.com/utdream/lucee-installer/issues/84))
