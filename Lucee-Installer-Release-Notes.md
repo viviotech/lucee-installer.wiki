@@ -1,3 +1,9 @@
+## Lucee 5.2.2.071 pl0
+Lucee 5.2.2.071 pl0 was released August 3rd, 2017
+
+* [UPDATE] All: Updated the JRE to version 1.8.0_144
+* [UPDATE] All: Updated Tomcat to version 8.5.16
+
 ## Lucee 5.1.4.019 pl0
 Lucee 5.1.4.019 pl0 was released May 4th, 2017
 
