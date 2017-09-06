@@ -1,3 +1,8 @@
+## Lucee 5.2.3.035 pl0
+Lucee 5.2.3.035 pl0 was released September 6th, 2017
+
+* [UPDATE] All: Updated Lucee to latest monthly release.
+
 ## Lucee 5.2.2.071 pl0
 Lucee 5.2.2.071 pl0 was released August 3rd, 2017
 
