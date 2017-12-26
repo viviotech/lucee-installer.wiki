@@ -1,3 +1,10 @@
+## Lucee 5.2.5.020 pl0
+Lucee 5.2.5.020 pl0 was released December 26th, 2017
+
+* [UPDATE] All: Updated the JRE to version 1.8.0_152
+* [UPDATE] All: Updated Tomcat to version 8.5.24
+* [Fix] All: Added warning message when installing to an existing directory. ([#86](https://github.com/utdream/lucee-installer/issues/86))
+
 ## Lucee 5.2.4.037 pl0
 Lucee 5.2.4.037 pl0 was released October 13th, 2017
 
