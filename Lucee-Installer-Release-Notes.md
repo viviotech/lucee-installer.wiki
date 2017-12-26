@@ -10,6 +10,7 @@ Lucee 5.2.4.037 pl0 was released October 13th, 2017
 
 * [UPDATE] All: Updated Lucee to latest monthly release.
 * [UPDATE] All: Updated Tomcat to version 8.5.23
+* [Fix] Linux: Removed .chart handler from default proxy config. ([#83](https://github.com/utdream/lucee-installer/issues/83))
 
 ## Lucee 5.2.3.035 pl0
 Lucee 5.2.3.035 pl0 was released September 6th, 2017
