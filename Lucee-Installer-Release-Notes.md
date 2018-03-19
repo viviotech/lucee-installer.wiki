@@ -1,3 +1,8 @@
+## Lucee 5.2.6.060 pl0
+Lucee 5.2.6.060 pl0 was released March 19th, 2018
+
+* [UPDATE] All: Updated Lucee core to address a regression
+
 ## Lucee 5.2.6.059 pl0
 Lucee 5.2.6.059 pl0 was released March 5th, 2018
 
