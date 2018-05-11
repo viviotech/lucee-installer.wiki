@@ -1,3 +1,11 @@
+## Lucee 5.2.7.062 pl0
+Lucee 5.2.7.062 pl0 was released May 10th, 2018
+
+* [UPDATE] All: Updated the JRE to version 1.8.0_172
+* [UPDATE] All: Updated Tomcat to version 8.5.31
+* [UPDATE] Windows: Updated the BonCode Connector from 1.0.27 to 1.0.36
+* [FIX] Linux: the lucee_ctl scripts now have a root user check ([#46](https://github.com/utdream/lucee-installer/issues/46))
+
 ## Lucee 5.2.6.060 pl0
 Lucee 5.2.6.060 pl0 was released March 19th, 2018
 
