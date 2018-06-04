@@ -1,3 +1,8 @@
+## Lucee 5.2.7.062 pl1
+Lucee 5.2.7.062 pl1 was released May 18th, 2018
+
+* [FIX] Windows: Installer Failing with "Error in xmlFileGet action" ([#91](https://github.com/viviotech/lucee-installer/issues/91))
+
 ## Lucee 5.2.7.062 pl0
 Lucee 5.2.7.062 pl0 was released May 10th, 2018
 
