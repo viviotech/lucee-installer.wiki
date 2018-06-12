@@ -1,3 +1,8 @@
+## Lucee 5.2.7.063 pl0
+Lucee 5.2.7.063 pl0 was released June 11th, 2018
+
+* [UPDATE] All: Simple Lucee Jar Update
+
 ## Lucee 5.2.7.062 pl1
 Lucee 5.2.7.062 pl1 was released May 18th, 2018
 
