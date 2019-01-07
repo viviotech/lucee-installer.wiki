@@ -1,3 +1,16 @@
+## Lucee 5.3.1.091 pl0
+Lucee 5.3.1.091 pl0 was released December 20th, 2018
+
+* [NEW] All: Added New Memory Settings Installer Settings to allow for custom initial memory config
+* [UPDATE] All: Updated Tomcat to version 9.0.14
+* [UPDATE] All: Updated Java from AdoptOpenJDK (build 1.8.0_192-b12) to AdoptOpenJDK (build 11+28)
+
+## Lucee 5.2.9.031 pl1
+Lucee 5.2.9.031 pl1 was released November 28th, 2018
+
+* [UPDATE] All: Updated Java from Oracle JRE to OpenJDK (AdoptOpenJDK) build 1.8.0_192-b12
+* [UPDATE] All: Discontinued support for 32-bit systems
+
 ## Lucee 5.2.9.031 pl0
 Lucee 5.2.9.031 pl0 was released September 4th, 2018
 
