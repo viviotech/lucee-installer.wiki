@@ -8,7 +8,7 @@ Lucee 5.3.1.091 pl0 was released December 20th, 2018
 ## Lucee 5.2.9.031 pl1
 Lucee 5.2.9.031 pl1 was released November 28th, 2018
 
-* [UPDATE] All: Updated Java from Oracle JRE to OpenJDK (AdoptOpenJDK) build 1.8.0_192-b12
+* [UPDATE] All: Updated Java from Oracle JRE to AdoptOpenJDK (build 1.8.0_192-b12)
 * [UPDATE] All: Discontinued support for 32-bit systems
 
 ## Lucee 5.2.9.031 pl0
