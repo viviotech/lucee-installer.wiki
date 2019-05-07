@@ -1,3 +1,16 @@
+## Lucee 5.3.1.102 pl0
+Lucee 5.3.1.102 pl0 was released...
+
+* [UPDATE] All: Updated Tomcat to version 9.0.19
+* [UPDATE] All: Updated Java from AdoptOpenJDK (build 11.0.2+9) to AdoptOpenJDK (build 11.0.3+7)
+* [UPDATE] All: Updated mod_cfml tomcat valve jar from 1.1.05 to 1.1.09 ([mod_cfml #22](https://github.com/viviotech/mod_cfml/issues/22))
+
+## Lucee 5.3.1.095 pl0
+Lucee 5.3.1.095 pl0 was released March 18, 2019
+
+* [UPDATE] All: Updated Tomcat to version 9.0.16
+* [UPDATE] All: Updated Java from AdoptOpenJDK (build 11+28) to AdoptOpenJDK (build 11.0.2+9)
+
 ## Lucee 5.3.1.091 pl0
 Lucee 5.3.1.091 pl0 was released December 20th, 2018
 
