@@ -1,5 +1,5 @@
 ## Lucee 5.3.1.102 pl0
-Lucee 5.3.1.102 pl0 was released...
+Lucee 5.3.1.102 pl0 was released May 6, 2019
 
 * [UPDATE] All: Updated Tomcat to version 9.0.19
 * [UPDATE] All: Updated Java from AdoptOpenJDK (build 11.0.2+9) to AdoptOpenJDK (build 11.0.3+7)
