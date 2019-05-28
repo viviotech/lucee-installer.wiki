@@ -1,3 +1,10 @@
+## Lucee 5.3.2.077 pl0
+Lucee 5.3.2.077 pl0 was released May 28, 2019
+
+* [UPDATE] All: Updated Tomcat to version 9.0.20
+* [FIX] Linux: lucee_ctl now supresses java output ([#95](https://github.com/utdream/lucee-installer/issues/95))
+* [FIX] Linux: lucee_ctl now waits 20s (was 10s) before forceful shutdown ([#96](https://github.com/utdream/lucee-installer/issues/96))
+
 ## Lucee 5.3.1.102 pl0
 Lucee 5.3.1.102 pl0 was released May 6, 2019
 
