@@ -1,3 +1,13 @@
+## Lucee 5.3.3.062 pl0
+Lucee 5.3.3.062 pl0 was released Sep 17, 2019
+
+* [UPDATE] All: Updated Tomcat to version 9.0.24
+* [UPDATE] All: Updated Java from AdoptOpenJDK (build 11.0.3+7) to AdoptOpenJDK (build 11.0.4+11)
+* [UPDATE] All: Updated mod_cfml from 1.1.09 to 1.1.11
+* [FIX] All: mod_cfml now defaults to 307 response code instead of 302 in order to preserve HTTP POST data ([mod_cfml #26](https://github.com/viviotech/mod_cfml/issues/26))
+* [FIX] All: HTTPOnly session cookies have been re-enabled. This setting was lost in a Tomcat update for a previous release. ([#23](https://github.com/viviotech/lucee-installer/issues/23))
+* [FIX] AJP: a connection timeout has been added to the Tomcat AJP connector config ([#98](https://github.com/viviotech/lucee-installer/issues/98))
+
 ## Lucee 5.3.2.077 pl0
 Lucee 5.3.2.077 pl0 was released May 28, 2019
 
