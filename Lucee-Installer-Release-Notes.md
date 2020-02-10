@@ -1,3 +1,9 @@
+## Lucee 5.3.4.077 pl0
+Lucee 5.3.4.077 pl0 was released
+
+* [UPDATE] All: Updated Tomcat to version 9.0.30
+* [UPDATE] All: Updated Java from AdoptOpenJDK (build 11.0.4+11) to AdoptOpenJDK (build 11.0.6+10)
+
 ## Lucee 5.3.3.062 pl0
 Lucee 5.3.3.062 pl0 was released Sep 17, 2019
 
