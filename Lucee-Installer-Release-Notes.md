@@ -1,3 +1,9 @@
+## Lucee 5.3.4.077 pl1
+Lucee 5.3.4.077 pl1 was released Feb ...
+
+* [UPDATE] All: Updated Tomcat to version 9.0.31
+* [UPDATE] Windows: Updated BonCode Connector from 1.0.36 to 1.0.41
+
 ## Lucee 5.3.4.077 pl0
 Lucee 5.3.4.077 pl0 was released Feb 11, 2020
 
