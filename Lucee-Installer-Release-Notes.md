@@ -1,3 +1,8 @@
+## Lucee 5.3.5.092 pl0
+Lucee 5.3.5.092 pl0 was released May 7, 2020
+
+* [UPDATE] All: Updated Tomcat to version 9.0.34
+
 ## Lucee 5.3.4.080 pl0
 Lucee 5.3.4.080 pl1 was released Mar 4, 2020
 
