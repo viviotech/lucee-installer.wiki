@@ -1,3 +1,12 @@
+## Lucee 5.3.6.061 pl0
+Lucee 5.3.6.061 pl0 was released May 20, 2020
+
+* [UPDATE] All: Updated Tomcat to version 9.0.35
+* [UPDATE] All: Updated Java from AdoptOpenJDK (build 11.0.6+10) to AdoptOpenJDK (build 11.0.7+10)
+* [FIX] All: The mod_cfml jar is no longer included if the user doesn't select it during install. This helps to simplify tomcat if mod_cfml is not being used. ([#105](https://github.com/viviotech/lucee-installer/issues/105))
+* [FIX] All: The mod_cfml config in the Tomcat server.xml is now commented out if mod_cfml is not selected during install ([#104](https://github.com/viviotech/lucee-installer/issues/104))
+* [FIX] Windows: Implemented updated service.bat for future implementation of service name customization ([#41](https://github.com/viviotech/lucee-installer/issues/41))
+
 ## Lucee 5.3.5.092 pl0
 Lucee 5.3.5.092 pl0 was released May 7, 2020
 
